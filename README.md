@@ -50,7 +50,7 @@ This project analyzes global solar energy data to understand solar energy produc
 
 | File | Description |
 |---|---|
-| Solar Energy Worldwide.pbip | Power BI Project |
+| Solar Energy Worldwide.pbip | Power BI Project | 
 | solar energy dataset.csv | Dataset |
 | Solar Dataset.pdf | Dataset Documentation |
 | Column Definitions (1).xlsx | Column Definitions |
