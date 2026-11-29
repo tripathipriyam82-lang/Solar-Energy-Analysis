@@ -28,7 +28,8 @@ This project analyzes global solar energy data to understand solar energy produc
 
 ### Page 1 – Executive Overview
 
-![Uploading page 1.png…]()
+<img width="1662" height="962" alt="page 1" src="https://github.com/user-attachments/assets/b59e2687-d38f-4336-bd89-a5133ad324f7" />
+
 
 
 
