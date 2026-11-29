@@ -28,7 +28,8 @@ This project analyzes global solar energy data to understand solar energy produc
 
 ### Page 1 – Executive Overview
 
-![Dashboard Page 1](page%201.png)
+![Uploading page 1.png…]()
+
 
 
 
