@@ -1,77 +1,69 @@
-# Solar Energy Data Analysis & Reporting
 
-## Project Overview
+# ☀️ Solar Energy Analysis
 
-This project focuses on analyzing worldwide solar energy data to understand global energy trends, regional performance, energy pricing, and investment opportunities using MySQL and Power BI.
+### Global Solar Energy Data Analysis & Visualization
 
-## Tools & Technologies
+An end-to-end data analytics project focused on exploring worldwide solar energy trends, regional performance, and renewable energy insights using Power BI and data analysis techniques.
 
-- MySQL
-- SQL
-- Microsoft Power BI
-- Power Query
-- DAX
-- Microsoft Excel
+## 📌 Project Overview
 
-## Project Objectives
+This project analyzes global solar energy data to understand solar energy production, regional variations, and trends across different countries.
 
-- Analyze worldwide solar energy data.
+## 🛠️ Tools & Technologies
+
+- Power BI – Dashboard Development & Visualization
+- SQL – Data Analysis and Querying
+- Excel – Data Exploration
+- CSV – Dataset
+
+## 🎯 Project Objectives
+
+- Analyze global solar energy trends.
 - Compare solar energy performance across regions.
-- Understand regional energy pricing patterns.
-- Explore solar energy investment opportunities.
-- Present geographical insights through map visualizations.
-- Support data-driven decision-making.
+- Identify top-performing countries.
+- Explore renewable energy growth patterns.
+- Present insights through interactive dashboards.
 
-## Project Workflow
+## 📊 Dashboard Preview
 
-1. Data Collection and Understanding
-2. Data Profiling and Validation
-3. Data Integration
-4. Data Cleaning and Transformation
-5. Data Modeling
-6. KPI Calculation using DAX
-7. Interactive Dashboard Development
-8. Business Insights and Reporting
+### Page 1 – Executive Overview
 
-## Repository Contents
+![Dashboard Page 1](page%201.png)
+
+### Page 2 – Regional Analysis
+
+![Dashboard Page 2](page%202.png)
+
+### Page 3 – Detailed Analysis
+
+![Dashboard Page 3](page%203.png)
+
+### Page 4 – Additional Insights
+
+![Dashboard Page 4](page%204.png)
+
+### Page 5 – Final Analysis
+
+![Dashboard Page 5](page%205.png)
+
+## 📁 Project Files
 
 | File | Description |
 |---|---|
-| solar energy dataset.csv | Solar energy dataset |
-| Column Definitions (1).xlsx | Dataset column definitions |
-| Solar Dataset.pdf | Project report |
-| Solar Energy Worldwide.pbip | Power BI project file |
-| Page 1 (1).png | Dashboard preview |
-| Page 2 (1).png | Dashboard preview |
-| Page 3 (1).png | Dashboard preview |
+| Solar Energy Worldwide.pbip | Power BI Project |
+| solar energy dataset.csv | Dataset |
+| Solar Dataset.pdf | Dataset Documentation |
+| Column Definitions (1).xlsx | Column Definitions |
 
-## Power BI Dashboard Preview
+## 💡 Key Insights
 
-### Page 1
+- Regional comparison of solar energy.
+- Country-wise solar energy trends.
+- Identification of leading solar energy markets.
 
-![Solar Energy Dashboard](SolarDashboard1.png)
+## 👨‍💻 Author
 
-### Page 2
+Priyam Tripathi
 
-![Solar Energy Analysis](SolarDashboard2.png)
-
-### Page 3
-
-![Solar Energy Dashboard Map](SolarDashboard3.png)
-
-
-## Business Applications
-
-- Renewable Energy Market Analysis
-- Regional Energy Performance Comparison
-- Investment Opportunity Assessment
-- Energy Pricing Analysis
-- Data-Driven Strategic Planning
-
-## Author
-
-**Priyam Tripathi**
-
-M.Sc. Mathematics and Computing
-
-Indian Institute of Technology (ISM), Dhanbad
+M.Sc. Mathematics & Computing  
+IIT (ISM) Dhanbad
