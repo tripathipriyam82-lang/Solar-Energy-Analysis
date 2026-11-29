@@ -49,15 +49,16 @@ This project focuses on analyzing worldwide solar energy data to understand glob
 
 ### Page 1
 
-![Dashboard Page 1](Page%201%20%281%29.png)
+![Solar Energy Dashboard](SolarDashboard1.png)
 
 ### Page 2
 
-![Dashboard Page 2](Page%202%20%281%29.png)
+![Solar Energy Analysis](SolarDashboard2.png)
 
 ### Page 3
 
-![Dashboard Page 3](Page%203%20%281%29.png)
+![Solar Energy Dashboard Map](SolarDashboard3.png)
+
 
 ## Business Applications
 
